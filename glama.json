@@ -1,0 +1,12 @@
+{
+  "$schema": "https://glama.ai/mcp/schemas/server.json",
+  "maintainers": ["ticklayer"],
+  "name": "SpotPriceHistory.com",
+  "identifier": "com.spotpricehistory/spotpricehistory",
+  "homepage": "https://www.spotpricehistory.com",
+  "endpoint": "https://www.spotpricehistory.com/mcp",
+  "transport": "streamable-http",
+  "license": "MIT",
+  "categories": ["finance", "data", "commodities", "economics"],
+  "description": "Zero-install remote MCP server for Gold, Silver, Platinum, Palladium, Copper, WTI/Brent Crude Oil, and Henry Hub Natural Gas wholesale spot quotes, exact karat & 38 sovereign coin melt calculations, US CPI-U inflation-adjusted prices, structural ratios, and multi-decade historical archives (1970-present)."
+}
