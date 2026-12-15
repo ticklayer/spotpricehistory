@@ -1,8 +1,8 @@
 {
-  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-10-17/server.schema.json",
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "com.spotpricehistory/spotpricehistory",
   "title": "SpotPriceHistory.com Commodity & Precious Metals MCP",
-  "description": "Independent historical commodity and precious-metals reference: live wholesale spot prices, exact karat and 38 sovereign coin/bar melt values, US CPI-U inflation-adjusted real prices (1947-present), structural ratios, ECB 10-currency FX, and multi-decade exact-date archives (1970-present).",
+  "description": "Historical gold, silver & oil spot prices, karat/coin melt calculators, CPI-U real prices & FX.",
   "version": "1.0.0",
   "websiteUrl": "https://www.spotpricehistory.com",
   "repository": {
@@ -14,17 +14,5 @@
       "type": "streamable-http",
       "url": "https://www.spotpricehistory.com/mcp"
     }
-  ],
-  "tools": [
-    "get_live_spot_prices",
-    "get_spot_price_by_date",
-    "calculate_karat_melt_value",
-    "calculate_coin_melt_value",
-    "get_commodity_ratios",
-    "get_all_time_highs",
-    "get_inflation_adjusted_price",
-    "convert_spot_currency",
-    "get_asset_history_ohlc",
-    "compare_purchasing_power"
   ]
 }
