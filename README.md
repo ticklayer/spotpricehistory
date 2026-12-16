@@ -4,6 +4,8 @@
 [![MCP Endpoint](https://img.shields.io/badge/MCP-Streamable%20HTTP-0f766e)](https://www.spotpricehistory.com/mcp)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](./LICENSE)
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-ticklayer-spotpricehistory-dbc3e50d/badge.svg)](https://www.tensorblock.co/mcp/servers/github-ticklayer-spotpricehistory-dbc3e50d)
+
 Independent historical commodity and precious-metals reference covering **Gold (`XAU`)**, **Silver (`XAG`)**, **Platinum (`XPT`)**, **Palladium (`XPD`)**, **Copper (`HG`)**, **WTI Crude Oil (`RWTC`)**, **Brent Crude Oil (`RBRTE`)**, and **Henry Hub Natural Gas (`RNGWHHD`)**.
 
 Provides live wholesale spot quotes, exact karat & 38 sovereign coin/bar melt values, US CPI-U (`CPIAUCSL`) inflation-adjusted real prices (1947–present), structural commodity ratios, official ECB 10-currency FX conversions (1999–present), and multi-decade exact-date archives (`1970–present` Gold, `1986–present` WTI Crude Oil, including the historic `2020-04-20` negative WTI settlement `-$36.98/bbl` EIA FOB).
